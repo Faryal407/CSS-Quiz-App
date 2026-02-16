@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS QUIZ</title>
+    <!--sweet alert link -->
+     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+     <!-- Css link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- login -->
+    <div id="login-container" class="card">
+        <h1> ✨ SMIT STUDENT LOGIN ✨</h1>
+        <input class="input" type="text" id="username" placeholder="Username">
+        <input class="input" type="password" id="userpassword" placeholder="Password">
+         <button id="login-btn">Sign In</button>
+    </div>
+
+    <!-- quiz -->
+    <div id="quiz-container" class="card hidden">
+        <h1>🌸CSS BASIC QUIZ🌸</h1>
+        <form id="quiz-form"></form>
+         <button id="submit-btn" class="hidden">Submit Quiz</button>
+    </div>
+
+
+    <!-- Result-->
+  <div id="result-container" class="card hidden">
+    <h1>🎉QUIZ RESULT🎉</h1>
+    <p id="score"></p>
+    <p id="correct"></p>
+    <p id="wrong"></p>
+    <button onclick="location.reload()">Restart</button>
+  </div>
+
+  <div></div>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
